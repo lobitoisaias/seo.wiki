@@ -2,7 +2,7 @@ A password generator word (also called a word-based password generator) creates 
 
 In this guide, you’ll learn how word-based password generators work, the best settings to use, examples of strong formats, common mistakes to avoid, and tips to keep your accounts safe.
 
-What Is a “[[text](url)](https://newstrendsgo.com/password-generator/) Word”?
+What Is a password generator Word”?
 
 A [password generator](https://newstrendsgo.com/password-generator/) word tool builds passwords by combining multiple randomly selected words, usually separated by hyphens, underscores, dots, or symbols.
 
